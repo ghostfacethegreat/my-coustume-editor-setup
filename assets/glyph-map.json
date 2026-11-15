@@ -1,0 +1,21 @@
+{
+  "brand": "◈",
+  "archive": "▤",
+  "book": "▥",
+  "folder": "",
+  "folder_open": "",
+  "file": "",
+  "python": "",
+  "typescript": "",
+  "javascript": "",
+  "go": "",
+  "markdown": "",
+  "terminal": "",
+  "git_branch": "",
+  "git_dirty": "●",
+  "success": "✓",
+  "warning": "!",
+  "error": "×",
+  "separator": "│",
+  "prompt": "╰─›"
+}

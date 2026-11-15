@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "profile": {
+    "workspace_name": "Library After Dark",
+    "assistant_name": "Mori",
+    "assistant_personality": "Calm, precise, proactive, and quietly capable. Be warm without being fawning; explain risky actions before taking them.",
+    "owner_name": ""
+  },
+  "appearance": {
+    "preset": "library-dark",
+    "accent": "#83B7E8",
+    "brass": "#C9A76B",
+    "animation": true,
+    "animation_speed": 0.035,
+    "glyphs": true,
+    "nerd_font": true,
+    "ascii_art": true
+  },
+  "fresh": {
+    "line_numbers": true,
+    "relative_line_numbers": false,
+    "line_wrap": false,
+    "tab_size": 4,
+    "indentation_guide": "active",
+    "rainbow_indentation": true,
+    "rulers": [100],
+    "show_tab_bar": true,
+    "show_status_bar": true
+  },
+  "ai": {
+    "provider": "opencode",
+    "speak_answers": false,
+    "providers": {
+      "opencode": {"command": "opencode", "interactive_args": [], "ask_args": ["run"]},
+      "claude": {"command": "claude", "interactive_args": [], "ask_args": ["-p"]},
+      "codex": {"command": "codex", "interactive_args": [], "ask_args": ["exec"]},
+      "gemini": {"command": "gemini", "interactive_args": [], "ask_args": ["-p"]},
+      "aider": {"command": "aider", "interactive_args": [], "ask_args": ["--message"]}
+    }
+  },
+  "voice": {
+    "enabled": true,
+    "engine": "macos-say",
+    "voice": "Alex",
+    "rate": 178,
+    "input_enabled": false,
+    "whisper_model": "",
+    "record_seconds": 12
+  }
+}
