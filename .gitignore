@@ -12,3 +12,4 @@ coverage/
 .coverage
 .pytest_cache/
 bin/editor-doctor
+*.pyc

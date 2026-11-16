@@ -15,7 +15,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 CONFIG_HOME = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config"))
 APP_HOME = CONFIG_HOME / "my-coustume-editor-setup"
 CONFIG_FILE = APP_HOME / "config.json"

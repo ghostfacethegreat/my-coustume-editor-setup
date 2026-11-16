@@ -25,7 +25,7 @@ mkdir -p "$APP_HOME/toolkit"
 chmod 755 "$APP_HOME/src/desk.py" "$BIN_DIR/desk" "$BIN_DIR/editor-tools"
 
 echo "Building TypeScript toolkit…"
-npm --prefix "$ROOT/toolkit" install --include=dev
+npm --prefix "$ROOT/toolkit" install --include=dev --no-audit --no-fund --progress=false
 npm --prefix "$ROOT/toolkit" run build
 rm -rf "$APP_HOME/toolkit/dist"
 cp -R "$ROOT/toolkit/dist" "$APP_HOME/toolkit/dist"

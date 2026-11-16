@@ -6,7 +6,7 @@ python:
 	python3 -m unittest discover -s tests -v
 
 typescript:
-	npm --prefix toolkit install --include=dev
+	npm --prefix toolkit install --include=dev --no-audit --no-fund --progress=false
 	npm --prefix toolkit test
 
 go:

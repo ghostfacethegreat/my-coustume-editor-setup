@@ -2,7 +2,7 @@
 
 > A customizable terminal-first editor environment with a dark archive aesthetic, glyph-rich Fresh theme, AI CLI integration, and a careful macOS installer.
 
-**Status:** the standalone source is built and local Python, TypeScript, Go, shell, install, and uninstall checks pass. GitHub publication and a clean install on the target Mac are still pending.
+**Release status:** source package assembled. The automated local checks cover Python (15 tests), TypeScript (8 tests), Go tests/vet, and shell syntax. Publishing and a clean Fresh/macOS install are separate steps and are not claimed complete until verified.
 
 ## Preview
 
@@ -163,14 +163,20 @@ GitHub Actions runs the Python, TypeScript, Go, and shell checks for pushes and 
 
 ## Publish
 
-The repository includes a safe publisher for the intended public repo `ghostfacethegreat/my-coustume-editor-setup`:
+The release ZIP contains the project files at its root (not inside an additional nested directory). After downloading `my-coustume-editor-setup-v0.3.1.zip` to `~/Downloads`, paste this block into Terminal from any directory:
 
 ```bash
-gh auth login
-./scripts/publish.sh
+set -e
+ZIP="$HOME/Downloads/my-coustume-editor-setup-v0.3.1.zip"
+PROJECT="$HOME/Projects/my-coustume-editor-setup"
+test -f "$ZIP" || { echo "ZIP not found: $ZIP"; exit 1; }
+mkdir -p "$PROJECT"
+ditto -x -k "$ZIP" "$PROJECT"
+cd "$PROJECT"
+bash scripts/publish.sh
 ```
 
-It runs tests before publishing. It creates the public repository if it does not exist, or pushes to it if it already exists. It refuses to replace an unrelated `origin` remote.
+The publisher uses the existing `gh` login (it does not ask you to log in again), checks that the authenticated account is `ghostfacethegreat`, runs all tests, creates the public repository if it is missing, sets the correct `origin`, pushes `main`, and verifies that the remote commit matches the local commit. It never force-pushes and refuses to replace an unrelated `origin` remote. If a previous attempt created an empty or README-only repository, rerunning the same command is safe.
 
 ## Uninstall
 

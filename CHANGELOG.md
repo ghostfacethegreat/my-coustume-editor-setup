@@ -1,10 +1,16 @@
 # Changelog
 
-## 0.3.0 — Standalone editor environment
+## 0.3.1 — Reliable publishing and first-run guidance
 
-- Promoted the Fresh terminal workspace into a standalone repository.
-- Added the Python setup wizard, glyph-rich archive dashboard, Fresh theme generator, and zsh integration.
-- Added a TypeScript config/provider toolkit with safe own-key validation and atomic backups.
-- Added Go system diagnostics and cross-language CI.
-- Added a single-command test runner and guarded GitHub publisher.
-- Documented macOS setup, release checks, glyph mapping, and uninstallation.
+- Reworked the GitHub publisher to use existing GitHub CLI authentication, validate the account, create the repository separately, configure the remote, push safely, and verify the remote commit.
+- Made publishing retryable if repository creation succeeded but a prior push failed.
+- Added Homebrew-based installation of missing publisher prerequisites.
+- Added safe reconciliation for an existing remote `main` branch without force-pushing.
+- Made npm dependency installation bounded and more informative on network failures.
+- Added exact macOS ZIP extraction and publishing instructions that work from any Terminal directory.
+
+## 0.3.0 — Standalone multi-language editor workspace
+
+- Added a standalone Python workspace and Fresh theme integration.
+- Added the TypeScript configuration/provider toolkit and Go diagnostics.
+- Added cross-language tests, documentation, glyph assets, and GitHub Actions CI.

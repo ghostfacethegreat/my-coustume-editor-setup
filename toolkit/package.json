@@ -1,6 +1,6 @@
 {
   "name": "my-coustume-editor-toolkit",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": false,
   "description": "Safe configuration, provider, palette and diagnostics tools for My coustume editor setup",
   "license": "MIT",

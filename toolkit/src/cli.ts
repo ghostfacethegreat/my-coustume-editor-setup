@@ -204,7 +204,7 @@ function main(args: string[]): number {
       return 0;
     }
     if (command === "--version" || command === "-v") {
-      console.log("0.3.0");
+      console.log("0.3.1");
       return 0;
     }
     if (command === "doctor") return runDoctor();
