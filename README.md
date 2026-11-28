@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="assets/brand-banner.svg" alt="Ghostface independent software banner" width="100%">
+
+<sub>✦ AI SYSTEMS &nbsp;·&nbsp; ⌘ MACOS SOFTWARE &nbsp;·&nbsp; ⟡ AUTOMATION &nbsp;·&nbsp; ⌬ DEVELOPER TOOLS</sub>
+
+</div>
+
+---
+
 # My coustume editor setup
 
 > A customizable terminal-first editor environment with a dark archive aesthetic, glyph-rich Fresh theme, AI CLI integration, and a careful macOS installer.
@@ -189,3 +199,10 @@ The uninstaller removes the launchers, installed app copy, diagnostic binary, an
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+---
+
+<div align="center">
+  <sub>✦ GHOSTFACE / INDEPENDENT SOFTWARE DEVELOPMENT &nbsp;·&nbsp; RESEARCH / BUILD / REFINE</sub>
+</div>
